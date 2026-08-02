@@ -1,0 +1,42 @@
+# The same list as originals.yaml, minus the prefix.
+#
+# builtinMode: template defers every one of these to the consuming build, so
+# every value below must still be an unresolved token in the packaged manifests
+# and must appear in the manifests contract's required set. Any substituted
+# value here means a built-in leaked this build's identity into a template.
+
+# --- From the environment, written by prepare-substitution-tokens ---
+ProjectName: ${ProjectName}
+Version: ${Version}
+VersionMajor: ${VersionMajor}
+VersionMinor: ${VersionMinor}
+VersionPatch: ${VersionPatch}
+Version2Part: ${Version2Part}
+Version3Part: ${Version3Part}
+Version4Part: ${Version4Part}
+VersionDnsSafe: ${VersionDnsSafe}
+Version2PartDnsSafe: ${Version2PartDnsSafe}
+Version3PartDnsSafe: ${Version3PartDnsSafe}
+Version4PartDnsSafe: ${Version4PartDnsSafe}
+GitTag: ${GitTag}
+IsRelease: ${IsRelease}
+DockerTag: ${DockerTag}
+DockerImageName: ${DockerImageName}
+ManifestsZipFileName: ${ManifestsZipFileName}
+TargetRegistry: ${TargetRegistry}
+TargetNamespace: ${TargetNamespace}
+
+# --- From the builtin-resolved-tokens disk scan, written by earlier steps ---
+BuildTimestamp: ${BuildTimestamp}
+BuildMode: ${BuildMode}
+BuildPlatform: ${BuildPlatform}
+ImageBuildCommand: ${ImageBuildCommand}
+GitHashFull: ${GitHashFull}
+GitHashShort: ${GitHashShort}
+GitBranch: ${GitBranch}
+GitRepositoryName: ${GitRepositoryName}
+GitRepositoryOwner: ${GitRepositoryOwner}
+RepositoryName: ${RepositoryName}
+RepositoryOwner: ${RepositoryOwner}
+KaptainpmKind: ${KaptainpmKind}
+KaptainpmMetadataDescription: ${KaptainpmMetadataDescription}
