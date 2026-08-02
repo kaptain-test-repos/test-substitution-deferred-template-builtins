@@ -1,0 +1,46 @@
+# Every built-in this build kind emits, under the Original prefix.
+#
+# builtinMode: template publishes this build's own values under that prefix, so
+# every value below must be fully substituted in the packaged manifests. Any
+# remaining ${...} here means a built-in was deferred that should not have been.
+#
+# Keep in lockstep with builtins.yaml - the two files are the same list, and the
+# assertion is that this one has no tokens left and that one has nothing but.
+
+# --- From the environment, written by prepare-substitution-tokens ---
+OriginalProjectName: ${OriginalProjectName}
+OriginalVersion: ${OriginalVersion}
+OriginalVersionMajor: ${OriginalVersionMajor}
+OriginalVersionMinor: ${OriginalVersionMinor}
+OriginalVersionPatch: ${OriginalVersionPatch}
+OriginalVersion2Part: ${OriginalVersion2Part}
+OriginalVersion3Part: ${OriginalVersion3Part}
+OriginalVersion4Part: ${OriginalVersion4Part}
+OriginalVersionDnsSafe: ${OriginalVersionDnsSafe}
+OriginalVersion2PartDnsSafe: ${OriginalVersion2PartDnsSafe}
+OriginalVersion3PartDnsSafe: ${OriginalVersion3PartDnsSafe}
+OriginalVersion4PartDnsSafe: ${OriginalVersion4PartDnsSafe}
+OriginalGitTag: ${OriginalGitTag}
+OriginalIsRelease: ${OriginalIsRelease}
+OriginalDockerTag: ${OriginalDockerTag}
+OriginalDockerImageName: ${OriginalDockerImageName}
+OriginalManifestsZipFileName: ${OriginalManifestsZipFileName}
+OriginalTargetRegistry: ${OriginalTargetRegistry}
+
+# Always written, legitimately empty when targetIncludeNamespace is false.
+OriginalTargetNamespace: ${OriginalTargetNamespace}
+
+# --- From the builtin-resolved-tokens disk scan, written by earlier steps ---
+OriginalBuildTimestamp: ${OriginalBuildTimestamp}
+OriginalBuildMode: ${OriginalBuildMode}
+OriginalBuildPlatform: ${OriginalBuildPlatform}
+OriginalImageBuildCommand: ${OriginalImageBuildCommand}
+OriginalGitHashFull: ${OriginalGitHashFull}
+OriginalGitHashShort: ${OriginalGitHashShort}
+OriginalGitBranch: ${OriginalGitBranch}
+OriginalGitRepositoryName: ${OriginalGitRepositoryName}
+OriginalGitRepositoryOwner: ${OriginalGitRepositoryOwner}
+OriginalRepositoryName: ${OriginalRepositoryName}
+OriginalRepositoryOwner: ${OriginalRepositoryOwner}
+OriginalKaptainpmKind: ${OriginalKaptainpmKind}
+OriginalKaptainpmMetadataDescription: ${OriginalKaptainpmMetadataDescription}

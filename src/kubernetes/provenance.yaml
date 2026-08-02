@@ -1,0 +1,24 @@
+# The pattern the Original prefix exists for.
+#
+# The resource is named for whoever imports it, so ${ProjectName} defers. The
+# annotations record where it came from, so those take Original* and resolve to
+# this build. A consumer ends up with a resource carrying its own name and an
+# honest record of the template that produced it.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: ${ProjectName}-template-provenance
+  labels:
+    app.kubernetes.io/name: ${ProjectName}
+    app.kubernetes.io/managed-by: Kaptain
+  annotations:
+    kaptain.org/template-project-name: ${OriginalProjectName}
+    kaptain.org/template-version: ${OriginalVersion}
+    kaptain.org/template-git-tag: ${OriginalGitTag}
+    kaptain.org/template-source-repository: ${OriginalGitRepositoryOwner}/${OriginalGitRepositoryName}
+    kaptain.org/template-built-at: ${OriginalBuildTimestamp}
+data:
+  consumer-project: ${ProjectName}
+  consumer-version: ${Version}
+  template-project: ${OriginalProjectName}
+  template-version: ${OriginalVersion}

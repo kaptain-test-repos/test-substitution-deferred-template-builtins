@@ -1,0 +1,18 @@
+apiVersion: kaptain.org/1.25
+kind: kubernetes-app-manifests-only
+
+metadata:
+  description: "Deferred built-in tokens under builtinMode: template"
+
+spec:
+  global:
+    projectName:
+      stripRepositoryNamePrefix: test
+    tokens:
+      builtinMode: template
+  main:
+    generators:
+      workload:
+        type: none
+    hooks:
+      postPackageTests: .github/bin/assert-deferred-builtins.bash
