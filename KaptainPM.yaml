@@ -1,4 +1,4 @@
-apiVersion: kaptain.org/1.25
+apiVersion: kaptain.org/1.39
 kind: kubernetes-app-manifests-only
 
 metadata:

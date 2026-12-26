@@ -8,8 +8,9 @@ on:
 
 jobs:
   build:
-    uses: kube-kaptain/buildon-github-actions/.github/workflows/kubernetes-app-manifests-only.yaml@1.1.52
+    uses: kube-kaptain/buildon-github-actions/.github/workflows/kubernetes-app-manifests-only.yaml@gh-checks-retry-start
     permissions:
       contents: write
       packages: write
       checks: write
+      id-token: write
